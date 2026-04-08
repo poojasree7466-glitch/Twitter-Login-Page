@@ -1,0 +1,118 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 360px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 31px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+/* Button Styles */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.btn-white {
+    background-color: white;
+    color: black;
+}
+
+.btn-white:hover {
+    background-color: #e6e6e6;
+}
+
+.btn-white .icon {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.btn-next {
+    background-color: #eff3f4;
+    color: #0f1419;
+    margin-top: 12px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #536471;
+    color: white;
+}
+
+.btn-outline:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* Separator "or" */
+.separator {
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    line-height: 0.1em;
+    margin: 10px 0 20px;
+}
+
+.separator span {
+    background: #000;
+    padding: 0 10px;
+    color: #fff;
+    font-size: 15px;
+}
+
+/* Input Field */
+.input-field {
+    width: 100%;
+    padding: 16px;
+    background-color: black;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: white;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.input-field:focus {
+    outline: 2px solid #1d9bf0;
+    border-color: transparent;
+}
+
+.input-field::placeholder {
+    color: #71767b;
+}
